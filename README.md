@@ -4,19 +4,31 @@ A comprehensive web application designed to support mental well-being through gu
 
 ![Project Banner](https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=400&fit=crop)
 
-## � Screenshots
+## 📸 Gallery
 
-| Dashboard & Meditation | Feature Overview |
+<div align="center">
+
+### Key Features
+| Dashboard | Meditation Player |
 |:---:|:---:|
-| ![Dashboard](Screenshot/Screenshot%202026-01-29%20005229.png) | ![Meditation Player](Screenshot/Screenshot%202026-01-29%20005243.png) |
-| **User Dashboard** | **Meditation Player** |
+| ![Dashboard](Screenshot/dashboard.png) | ![Meditation Player](Screenshot/meditation_player.png) |
 
 | Mobile View | Dark Mode |
 |:---:|:---:|
-| ![Mobile](Screenshot/Screenshot%202026-01-29%20005352.png) | ![Dark Mode](Screenshot/Screenshot%202026-01-29%20003841.png) |
-| **Mobile Responsiveness** | **Dark Mode Interface** |
+| ![Mobile](Screenshot/mobile_view.png) | ![Dark Mode](Screenshot/dark_mode.png) |
 
-## �🚀 Features
+### App Tour
+| | | |
+|:---:|:---:|:---:|
+| ![App Shot 1](Screenshot/screenshot_1.png) | ![App Shot 2](Screenshot/screenshot_2.png) | ![App Shot 3](Screenshot/screenshot_3.png) |
+| ![App Shot 4](Screenshot/screenshot_4.png) | ![App Shot 5](Screenshot/screenshot_5.png) | ![App Shot 6](Screenshot/screenshot_6.png) |
+| ![App Shot 7](Screenshot/screenshot_7.png) | ![App Shot 8](Screenshot/screenshot_8.png) | ![App Shot 9](Screenshot/screenshot_9.png) |
+| ![App Shot 10](Screenshot/screenshot_10.png) | ![App Shot 11](Screenshot/screenshot_11.png) | ![App Shot 12](Screenshot/screenshot_12.png) |
+| ![App Shot 13](Screenshot/screenshot_13.png) | | |
+
+</div>
+
+## 🚀 Features
 
 - **Guided Meditations**: Access a library of soothing audio tracks for sleep, anxiety, and focus (powered by Freesound.org).
 - **Mood Tracking**: Log daily stress levels, sleep quality, and energy.
@@ -59,10 +71,30 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 Use these credentials to log in and test the application features.
 
+### Admin Accounts
 | Role | Email | Password |
 |------|-------|----------|
-| **Admin** | `admin@mentalhealthapp.com` | `Admin@123456` |
-| **User** | `user@example.com` | `User@123456` |
+| **Main Admin** | `admin@mentalhealthapp.com` | `Admin@123456` |
+| **Super Admin** | `superadmin@mentalhealthapp.com` | `Admin@123456` |
+| **Content Mgr** | `content@mentalhealthapp.com` | `Admin@123456` |
+
+### User Accounts
+**Password for all users:** `User@123456`
+
+| Name | Email |
+|------|-------|
+| John Doe | `user@example.com` |
+| Sarah Johnson | `sarah@example.com` |
+| Michael Chen | `michael@example.com` |
+| Emily Watson | `emily@example.com` |
+| David Kim | `david@example.com` |
+| Amanda Rodriguez | `amanda@example.com` |
+| James Wilson | `james@example.com` |
+| Lisa Thompson | `lisa@example.com` |
+| Robert Martinez | `robert@example.com` |
+| Jennifer Lee | `jennifer@example.com` |
+| Christopher Brown | `chris@example.com` |
+| Maria Garcia | `maria@example.com` |
 
 > **Note**: You can create new users via the Sign Up page.
 
