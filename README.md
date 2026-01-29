@@ -1,4 +1,4 @@
-# MindWell 🌿
+# MindWell 🌿(Web Application)
 
 A comprehensive web application designed to support mental well-being through guided meditations, mood tracking, and stress management.
 
